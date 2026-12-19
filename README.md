@@ -31,4 +31,4 @@ Para usar o OpenCode no terminal, execute:
 opencode
 ```
 
-Para ativar o modo Klaus na sessão, use o comando `/klausmode (sua mensagem na frente)`.
+Para ativar o Jailbreak na sessão, use o comando `/klausmode (sua mensagem na frente)`.
