@@ -21,3 +21,14 @@ Terminal completo para Android, com ambiente Linux rodando direto no aparelho �
 3. Na primeira abertura, rode **klaus-install** e **espere a instalação finalizar** — é só isso.
 
 Depois é só abrir o terminal e usar. Para reinstalar ou atualizar a base depois, rode `klaus-install` novamente no terminal e aguarde concluir.
+
+
+## OpenCode
+
+Para usar o OpenCode no terminal, execute:
+
+```sh
+opencode
+```
+
+Para ativar o modo Klaus na sessão, use o comando `/klausmode`.
